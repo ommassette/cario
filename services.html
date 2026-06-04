@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Cario Shine</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root { --accent-red: #c62828; }
+        .bg-red { background-color: var(--accent-red); }
+        .text-red { color: var(--accent-red); }
+        
+        .service-card { 
+            transition: transform 0.2s, box-shadow 0.2s; 
+            border-radius: 12px; 
+        }
+        .service-card:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08) !important; 
+        }
+        .price-tag { 
+            font-size: 1.25rem; 
+            font-weight: 700; 
+            color: var(--accent-red); 
+        }
+        .footer-link { color: #ccc; text-decoration: none; display: block; margin-bottom: 5px; transition: color 0.2s; }
+        .footer-link:hover { color: #fff; }
+        .social-icon { color: #ccc; font-size: 1.5rem; transition: color 0.2s; }
+        .social-icon:hover { color: var(--accent-red); }
+    </style>
+</head>
+<body class="bg-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-red shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Cario Shine</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="bg-white border-bottom py-5 mb-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-2">Our Premium Services</h1>
+            <p class="lead text-muted">Professional, transparent, and 24/7 automotive care solutions in Wangige.</p>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <main class="container mb-5">
+        <div class="row g-4">
+            <!-- Service 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm service-card bg-white p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-tools text-red fs-2 me-3"></i>
+                        <h4 class="fw-bold mb-0">Mechanical Repairs</h4>
+                    </div>
+                    <p class="text-muted small flex-grow-1">Complete engine, brake, suspension, and transmission repairs handled by certified precision technicians.</p>
+                    <hr class="my-3 border-light">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="small text-muted">Starting from</span>
+                        <span class="price-tag">Ksh 2,500</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm service-card bg-white p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-lightning-charge text-red fs-2 me-3"></i>
+                        <h4 class="fw-bold mb-0">Auto Electrical</h4>
+                    </div>
+                    <p class="text-muted small flex-grow-1">Battery testing, starter motor fixes, alternator replacement, and intricate wiring fault resolutions.</p>
+                    <hr class="my-3 border-light">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="small text-muted">Starting from</span>
+                        <span class="price-tag">Ksh 1,500</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm service-card bg-white p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-droplet-half text-red fs-2 me-3"></i>
+                        <h4 class="fw-bold mb-0">Oil & Fluids</h4>
+                    </div>
+                    <p class="text-muted small flex-grow-1">Premium grade engine oil changes, brake fluid flushes, coolant refilling, and filter replacements.</p>
+                    <hr class="my-3 border-light">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="small text-muted">Starting from</span>
+                        <span class="price-tag">Ksh 3,500</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm service-card bg-white p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-shield-check text-red fs-2 me-3"></i>
+                        <h4 class="fw-bold mb-0">Computer Diagnostics</h4>
+                    </div>
+                    <p class="text-muted small flex-grow-1">Advanced OBD2 scanning to identify check engine lights, sensor issues, and electronic control malfunctions.</p>
+                    <hr class="my-3 border-light">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="small text-muted">Starting from</span>
+                        <span class="price-tag">Ksh 2,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm service-card bg-white p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-truck text-red fs-2 me-3"></i>
+                        <h4 class="fw-bold mb-0">Emergency Towing</h4>
+                    </div>
+                    <p class="text-muted small flex-grow-1">24/7 flatbed roadside assistance and vehicle recovery services within Wangige and surrounding areas.</p>
+                    <hr class="my-3 border-light">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="small text-muted">Flat Rate</span>
+                        <span class="price-tag">Ksh 4,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border shadow-sm service-card bg-white p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-activity text-red fs-2 me-3"></i>
+                        <h4 class="fw-bold mb-0">Wheel Alignment</h4>
+                    </div>
+                    <p class="text-muted small flex-grow-1">Precision laser wheel alignment, tire balancing, and suspension tuning to guarantee safe handling.</p>
+                    <hr class="my-3 border-light">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="small text-muted">Starting from</span>
+                        <span class="price-tag">Ksh 1,800</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-dark text-light py-5 mt-auto">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <a href="index.html" class="footer-link"><i class="bi bi-chevron-right small me-1"></i> Home</a>
+                    <a href="#" class="footer-link"><i class="bi bi-chevron-right small me-1"></i> Services</a>
+                    <a href="index.html#about" class="footer-link"><i class="bi bi-chevron-right small me-1"></i> About</a>
+                    <a href="index.html#testimonials" class="footer-link"><i class="bi bi-chevron-right small me-1"></i> Testimonials</a>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3">Contact Info</h5>
+                    <p class="mb-2"><i class="bi bi-telephone-fill text-red me-2"></i> +254 700 000000</p>
+                    <p class="mb-2"><i class="bi bi-clock-fill text-red me-2"></i> 24/7 Open</p>
+                    <p class="mb-3"><i class="bi bi-geo-alt-fill text-red me-2"></i> Wangige, Kenya</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.123!2d36.71!3d-1.25!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1b4!2sWangige!5e0!3m2!1sen!2ske!4v1!5m2!1sen!2ske" width="100%" height="150" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="text-center text-white small">
+                <p class="mb-0">&copy; 2026 Cario Shine. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
